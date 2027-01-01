@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{0405d96b-895f-5a57-b203-a9652935c35f}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{ab1bdd0d-8be4-5d5f-b076-2e861465a847}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{a7b8056d-fde5-567d-8220-a93b74f065ea}" name="General"><labels><label description="担当者" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{656189b9-d9a6-507a-b648-ef6b4f5413c8}"><labels><label description="氏名" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{37ba4fbe-15b1-51ad-98e5-e21d5309c2bb}"><labels><label description="顧客" languagecode="1041" /></labels><control id="ya_customer" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_customer" /></cell></row>
+<row><cell id="{da295a82-9df2-5b30-8f13-c867a1c6c658}"><labels><label description="部署名" languagecode="1041" /></labels><control id="ya_department" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_department" /></cell></row>
+<row><cell id="{33290a5b-39c8-5aa7-833f-c98480f38892}"><labels><label description="役職名" languagecode="1041" /></labels><control id="ya_position" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_position" /></cell></row>
+<row><cell id="{b650e4e3-38d8-5dde-9cfc-e57bdd125ae8}"><labels><label description="電話番号" languagecode="1041" /></labels><control id="ya_phone" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_phone" /></cell></row>
+<row><cell id="{198d4b88-fade-5506-aeb0-deef5afe9872}"><labels><label description="メールアドレス" languagecode="1041" /></labels><control id="ya_mailaddress" classid="{ADA2203E-B4CD-49BE-9DDF-234642B43B52}" datafieldname="ya_mailaddress" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

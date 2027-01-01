@@ -1,0 +1,15 @@
+<duplicaterule uniquename="dre34b945066c02bbe23575b9980affdc17e48219a6742af380e69f19dc756cd2b">
+  <baseentityname>ya_customer</baseentityname>
+  <description>電話番号が同じ顧客を重複とみなします</description>
+  <excludeinactiverecords>1</excludeinactiverecords>
+  <iscasesensitive>0</iscasesensitive>
+  <iscustomizable>1</iscustomizable>
+  <matchingentityname>ya_customer</matchingentityname>
+  <name>同じ電話番号の顧客</name>
+  <duplicateruleconditions>
+    <duplicaterulecondition baseattributename="ya_phone" matchingattributename="ya_phone" operatorcode="0" uniquerulename="dre34b945066c02bbe23575b9980affdc17e48219a6742af380e69f19dc756cd2b">
+      <ignoreblankvalues>1</ignoreblankvalues>
+      <iscustomizable>1</iscustomizable>
+    </duplicaterulecondition>
+  </duplicateruleconditions>
+</duplicaterule>
