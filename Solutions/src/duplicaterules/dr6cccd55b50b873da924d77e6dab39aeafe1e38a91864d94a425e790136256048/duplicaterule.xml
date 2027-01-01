@@ -1,0 +1,15 @@
+<duplicaterule uniquename="dr6cccd55b50b873da924d77e6dab39aeafe1e38a91864d94a425e790136256048">
+  <baseentityname>ya_customer</baseentityname>
+  <description>顧客IDが同じ顧客を重複とみなします</description>
+  <excludeinactiverecords>1</excludeinactiverecords>
+  <iscasesensitive>0</iscasesensitive>
+  <iscustomizable>1</iscustomizable>
+  <matchingentityname>ya_customer</matchingentityname>
+  <name>同じ顧客IDの顧客</name>
+  <duplicateruleconditions>
+    <duplicaterulecondition baseattributename="ya_id" matchingattributename="ya_id" operatorcode="0" uniquerulename="dr6cccd55b50b873da924d77e6dab39aeafe1e38a91864d94a425e790136256048">
+      <ignoreblankvalues>1</ignoreblankvalues>
+      <iscustomizable>1</iscustomizable>
+    </duplicaterulecondition>
+  </duplicateruleconditions>
+</duplicaterule>
